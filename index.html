@@ -70,7 +70,7 @@ import {getFirestore,doc,setDoc,collection,onSnapshot,updateDoc,deleteDoc,runTra
 import {getAuth,signInWithEmailAndPassword,signOut,onAuthStateChanged} from "https://www.gstatic.com/firebasejs/10.14.1/firebase-auth.js";
 
 /* >>> Pega aquí la configuración de tu app web de Firebase <<< */
-const CONFIG={apiKey:"TU_API_KEY",authDomain:"TU_PROYECTO.firebaseapp.com",projectId:"TU_PROYECTO",appId:"TU_APP_ID"};
+const CONFIG={apiKey: "AIzaSyCUhHLewfXGjJ6SU7cqowbIx_cY5sY--L8", authDomain: "pedidos-de-comida-f1b03.firebaseapp.com", projectId: "pedidos-de-comida-f1b03", storageBucket: "pedidos-de-comida-f1b03.firebasestorage.app", messagingSenderId: "376974288956", appId: "1:376974288956:web:07b25fa2477606f0bfbb39"};
 
 const app=initializeApp(CONFIG),db=getFirestore(app),auth=getAuth(app);
 const P=[["emp","Empanada de pino",4],["sell","Selladito (jamón y queso)",2.5],["mil","Mil hojas",3],["chil","Chilenito",3],["pan","Pan de pascua",5],["cola","Cola de mono",2],["te","Té",1],["cafe","Café",1],["ref","Refresco",1.5],["agua","Agua",1]];
